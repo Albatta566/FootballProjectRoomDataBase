@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <ImageView
+            android:id="@+id/ivItemPlayerImage"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:contentDescription="صورة اللاعب"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_camera"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvPlayerName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="10dp"
+            android:text="اسم اللاعب"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/tvShirtNumber"
+            app:layout_constraintStart_toEndOf="@id/ivItemPlayerImage"
+            app:layout_constraintTop_toTopOf="@id/ivItemPlayerImage" />
+
+        <TextView
+            android:id="@+id/tvShirtNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="#10"
+            android:textColor="#E91E63"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/ivItemPlayerImage" />
+
+        <TextView
+            android:id="@+id/tvTeam"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="المنتخب"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tvPlayerName"
+            app:layout_constraintTop_toBottomOf="@id/tvPlayerName" />
+
+        <ImageView
+            android:id="@+id/ivEditProduct"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="10dp"
+            android:contentDescription="تعديل اللاعب"
+            android:src="@android:drawable/ic_menu_edit"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tvPlayerName"
+            app:layout_constraintTop_toBottomOf="@id/tvTeam"
+            app:tint="#4CAF50" />
+
+        <ImageView
+            android:id="@+id/ivDeleteProduct"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="16dp"
+            android:contentDescription="حذف اللاعب"
+            android:src="@android:drawable/ic_menu_delete"
+            app:layout_constraintBottom_toBottomOf="@id/ivEditProduct"
+            app:layout_constraintStart_toEndOf="@id/ivEditProduct"
+            app:layout_constraintTop_toTopOf="@id/ivEditProduct"
+            app:tint="#E53935" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
